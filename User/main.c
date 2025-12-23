@@ -758,7 +758,7 @@ int main(void)
 			default: break;
 		}
 			//�ϴ�onenet��ƽ̨
-			OneNet_SendData();
+			 OneNet_SendData();
 			
 
 	}
